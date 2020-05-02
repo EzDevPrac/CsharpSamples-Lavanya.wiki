@@ -8,7 +8,7 @@
  4.We use iterators quite frequently in our daily life. For example remote control of the TV. Any remote control that we use, just pick up the TV remote control and start pressing Up and Down or Forward and Back keys to iterate through the channels.
  
  **UML Diagram Of Iterator Pattern**
- 
+
  ![alt text](https://www.dofactory.com/images/diagrams/net/iterator.gif)
  
  **Example Code**
