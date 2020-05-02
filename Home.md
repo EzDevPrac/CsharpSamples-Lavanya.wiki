@@ -1,1 +1,1 @@
-Welcome to the CsharpSamples-Lavanya wiki!
+Welcome to the Design Pattern wiki!
