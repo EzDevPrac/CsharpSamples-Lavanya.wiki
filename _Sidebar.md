@@ -4,5 +4,4 @@
   
      * [UML Diagram](https://github.com/EzDevPrac/CsharpSamples-Lavanya/wiki/UML-Diagram)
      * [Example Code](https://github.com/EzDevPrac/CsharpSamples-Lavanya/wiki/Example-Code)
-     * [OutPut](https://github.com/EzDevPrac/CsharpSamples-Lavanya/wiki/Out-Put)
      * [Reference](https://github.com/EzDevPrac/CsharpSamples-Lavanya/wiki/Reference) 
